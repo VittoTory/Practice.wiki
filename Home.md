@@ -14,4 +14,15 @@
 **Ожидания от практики:** выполнение задачи радиообследования зоны покрытия сети стандарта Wi-Fi в Университете (включает как непосредственный обход помещений, так и перенос данных в специальную программу), а также рассмотрение стандартов при построении беспроводных сетей. 
 
 ***
-День первый (25.06)
+## Первая неделя:
+
+[**День первый (25.06)**](https://github.com/VittoTory/Practice/wiki/Day-1)
+[**День второй (26.06)**](https://github.com/VittoTory/Practice/wiki/Day-2)
+[**День третий (27.06)**](https://github.com/VittoTory/Practice/wiki/Day-3)
+[**День четвертый (28.06)**](https://github.com/VittoTory/Practice/wiki/Day-4)
+[**День пятый (29.06)**](https://github.com/VittoTory/Practice/wiki/Day-5)
+
+## Вторая неделя:
+
+[**День шестой (02.07)**](https://github.com/VittoTory/Practice/wiki/Day-6)
+[**День седьмой (03.07)**](https://github.com/VittoTory/Practice/wiki/Day-7)
