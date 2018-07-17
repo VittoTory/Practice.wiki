@@ -32,3 +32,7 @@
 
 ## Третья неделя:
 * [**День одиннадцатый (09.07)**](https://github.com/VittoTory/Practice/wiki/Daу-11)
+* [**День двенадцатый (10.07)**](https://github.com/VittoTory/Practice/wiki/Daу-12)
+* [**День тринадцатый (11.07)**](https://github.com/VittoTory/Practice/wiki/Daу-13)
+* [**День четырнадцатый (12.07)**](https://github.com/VittoTory/Practice/wiki/Daу-14)
+* [**День пятнадцатый (13.07)**](https://github.com/VittoTory/Practice/wiki/Daу-15)
