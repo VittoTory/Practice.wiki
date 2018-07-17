@@ -28,6 +28,7 @@
 * [**День седьмой (03.07)**](https://github.com/VittoTory/Practice/wiki/Day-7)
 * [**День восьмой (04.07)**](https://github.com/VittoTory/Practice/wiki/Day-8)
 * [**День девятый (05.07)**](https://github.com/VittoTory/Practice/wiki/Day-9)
+* [**День десятый (06.07)**](https://github.com/VittoTory/Practice/wiki/Daу-10)
 
 ## Третья неделя:
-* [**День шестой (02.07)**](https://github.com/VittoTory/Practice/wiki/Day-6)
+* [**День одиннадцатый (09.07)**](https://github.com/VittoTory/Practice/wiki/Daу-11)
